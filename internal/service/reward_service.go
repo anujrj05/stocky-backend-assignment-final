@@ -229,3 +229,4 @@ func (s *RewardService) GetPortfolio(ctx context.Context, userID string) ([]mode
 	return holdings, total.Round(4), nil
 }
 // TODO: add request timeout of 30s
+// TODO: add request timeout of 30s
