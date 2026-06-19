@@ -1,0 +1,6 @@
+.env
+.gopath/
+.gocache/
+bin/
+*.log
+.DS_Store

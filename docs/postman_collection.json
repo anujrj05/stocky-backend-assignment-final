@@ -1,0 +1,76 @@
+{
+  "info": {
+    "name": "Stocky Backend Assignment",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "POST /reward",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Content-Type", "value": "application/json"}
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user_id\": \"u_001\",\n  \"stock_symbol\": \"RELIANCE\",\n  \"quantity\": \"1.250000\",\n  \"rewarded_at\": \"2026-06-18T16:00:00+05:30\",\n  \"idempotency_key\": \"reward-u_001-20260618-1\",\n  \"brokerage_fee\": \"3.2500\",\n  \"stt_fee\": \"1.0000\",\n  \"gst_fee\": \"0.7650\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/reward",
+          "host": ["{{baseUrl}}"],
+          "path": ["reward"]
+        }
+      }
+    },
+    {
+      "name": "GET /today-stocks/:userId",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/today-stocks/u_001",
+          "host": ["{{baseUrl}}"],
+          "path": ["today-stocks", "u_001"]
+        }
+      }
+    },
+    {
+      "name": "GET /historical-inr/:userId",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/historical-inr/u_001",
+          "host": ["{{baseUrl}}"],
+          "path": ["historical-inr", "u_001"]
+        }
+      }
+    },
+    {
+      "name": "GET /stats/:userId",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/stats/u_001",
+          "host": ["{{baseUrl}}"],
+          "path": ["stats", "u_001"]
+        }
+      }
+    },
+    {
+      "name": "GET /portfolio/:userId",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/portfolio/u_001",
+          "host": ["{{baseUrl}}"],
+          "path": ["portfolio", "u_001"]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    }
+  ]
+}
