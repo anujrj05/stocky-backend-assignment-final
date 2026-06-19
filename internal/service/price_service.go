@@ -94,3 +94,4 @@ func (s *PriceService) fetchExternalPrice(stockSymbol string, asOf time.Time) (m
 	}, nil
 }
 // TODO: cache portfolio value in Redis
+// TODO: cache portfolio value in Redis
