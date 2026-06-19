@@ -81,3 +81,4 @@ func waitForShutdown(logger *logrus.Logger, srv *http.Server, database *sql.DB) 
 	logger.Info("server stopped")
 }
 // TODO: add Prometheus metrics endpoint
+// TODO: add Prometheus metrics endpoint
