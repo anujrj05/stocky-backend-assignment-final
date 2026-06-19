@@ -25,3 +25,4 @@ func NewPostgres(dsn string) (*sql.DB, error) {
 	return db, nil
 }
 // TODO: add connection retry logic on startup
+// TODO: add connection retry logic on startup
