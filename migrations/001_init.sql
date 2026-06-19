@@ -63,3 +63,4 @@ CREATE TABLE IF NOT EXISTS reward_adjustments (
     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 -- TODO: add index on price_snapshots(symbol, fetched_at)
+-- TODO: add index on price_snapshots(symbol, fetched_at)
