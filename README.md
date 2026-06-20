@@ -168,3 +168,4 @@ If needed, share `.env` values according to your deployment environment.
 
 
 
+// redis client for future caching layer
